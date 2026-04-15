@@ -1,6 +1,7 @@
 # n=input("Enter the missing value: ").split()
 
-# number=[int(i) for i in n]
+# number=[int(i) for i in n]      
+
 
 # maximun=max(number)
 # finding=set(range(1,maximun+1))
